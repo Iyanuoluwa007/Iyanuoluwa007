@@ -48,13 +48,67 @@ Location         →  Manchester, United Kingdom · Available globally
 
 | Project | Description | Stack | Links |
 |---|---|---|---|
-| **Sentinel Quant v3.2** | Multi-strategy AI trading system. Regime-aware risk management, confidence-weighted sizing, live paper deployment on Alpaca with public dashboard. | Python · Docker · Alpaca API · Next.js | [Repo](https://github.com/Iyanuoluwa007/Sentinel-Quant_PE) · [Dashboard](https://sentinel-quant-dashboard.vercel.app) |
+| **Sentinel Quant v3.2** | Multi-strategy AI trading system. Regime-aware risk management, confidence-weighted sizing. Runs real-money (Alpaca, Trading 212) and paper accounts; the public dashboard shows the paper account. | Python · Docker · Alpaca API · Next.js | [Repo](https://github.com/Iyanuoluwa007/Sentinel-Quant_PE) · [Dashboard](https://sentinel-quant-dashboard.vercel.app) |
 | **Signlytic AI** | Bidirectional BSL translation system. Direction 1: BSL video → speech using Video-SWIN Transformer. Direction 2: speech → animated BSL overlay in real time. | PyTorch · Video-SWIN · MediaPipe · React | [Repo](https://github.com/Iyanuoluwa007/Signlytic-Overlay) · [Site](https://signlytic-ai-website.vercel.app) |
-| **CARLA Autonomous Agent** | Hybrid VLA decision layer for self-driving. Custom YOLOv5 + ByteTrack + 4-tier FrontCollisionGuard + Pure Pursuit path following in CARLA simulator. | Python · CARLA · YOLOv5 · ByteTrack · OpenCV | [Repo](https://github.com/Iyanuoluwa007/Carla_project-YOLO-SSD) |
+| **CARLA Autonomous Agent** | Hybrid VLA decision layer for self-driving. Custom YOLOv11 + ByteTrack + 4-tier FrontCollisionGuard + Pure Pursuit path following in CARLA simulator. | Python · CARLA · YOLOv11 · ByteTrack · OpenCV | [Repo](https://github.com/Iyanuoluwa007/Carla_project-YOLO-SSD) |
 | **Autonomous Startup Builder** | Six AI agents that research markets, design products, architect backends, plan GTM strategy, and generate investor pitches — from a single prompt. | TypeScript · Next.js · Claude API | [Repo](https://github.com/Iyanuoluwa007/autonomous-startup-builder) |
 | **Nexus** | Multi-agent code refactoring system. AI swarm for autonomous codebase analysis, refactoring, testing, and documentation generation. | JavaScript · Next.js · Multi-Agent | [Repo](https://github.com/Iyanuoluwa007/Nexus) |
 | **ZetaBot** | Low-cost mobile robotic platform. Tank-wheel locomotion + 6-DOF arm, controlled via custom Android app with live video streaming. | C · Arduino · ESP32 · Android | [Repo](https://github.com/Iyanuoluwa007/zetabot) |
 | **AutoResearcher** | Local RAG system for reading and querying multiple PDFs using locally running LLMs (Llama 3, Mistral, Qwen) — fully offline, privacy-preserving. | Python · LangChain · Ollama · Chroma | [Repo](https://github.com/Iyanuoluwa007/AutoResearcher) |
+
+<br>
+<img src="./assets/divider.svg" width="100%"/>
+<br>
+
+## Production Apps (contract work)
+
+| App | Client | My role | Links |
+|---|---|---|---|
+| **NorrenWorld** | Norrenberger Financial Group | Contract. Architected the full-stack layer behind portfolio management, analytics and goal-based investing. 18,642 first-time iOS downloads in 90 days (App Store Connect) and 7K+ Android downloads (Google Play Console). | [Google Play](https://play.google.com/store/apps/details?id=com.norrenberger.nicmlmobile) · [App Store](https://apps.apple.com/ng/app/norrenworld/id6502291999) |
+| **First Edge** | First Asset Management (FirstHoldCo group) | Contract. Built the mobile experience and supporting services for account access, payments, fund subscriptions and portfolio records. Named in [ITPulse](https://itpulse.com.ng/first-edge-is-firstholdcos-bet-that-mutual-funds-can-go-mainstream) as one of the engineers behind it. | [App Store](https://apps.apple.com/us/app/first-edge/id6759828990) |
+
+<br>
+<img src="./assets/divider.svg" width="100%"/>
+<br>
+
+## Open Source
+
+**88 merged pull requests in third-party repositories** (as of 30 November 2026), including **Microsoft Olive**, **Intel OpenVINO** and **Roboflow supervision**. Credited by name in the release notes of [Roboflow supervision 0.31.3](https://github.com/roboflow/supervision/releases/tag/0.31.3) and [REA agents](https://github.com/morluto/rea/releases/tag/rea-agents-6.7.0).
+
+- **Top 20 all-time contributor** to [Roboflow supervision](https://github.com/roboflow/supervision/graphs/contributors) (51K+ stars), with 28 merged PRs
+- **#14 of 69 contributors** to [claude-mem](https://github.com/thedotmack/claude-mem/graphs/contributors) (120K+ stars), August to October 2026
+- **#24 of 66 contributors** to [PraisonAI](https://github.com/MervinPraison/PraisonAI/graphs/contributors) in 2026
+- **Intel OpenVINO** [#38942](https://github.com/openvinotoolkit/openvino/pull/38942) closed [issue #23611](https://github.com/openvinotoolkit/openvino/issues/23611), open since March 2024 after four earlier attempts; shipped in the 2026.5 milestone
+- Maintainer feedback: "Your reproduction matrix pinned down the real cause" (claude-mem owner, [#5089](https://github.com/thedotmack/claude-mem/pull/5089))
+
+| Project | Merged PRs |
+|---|---|
+| Microsoft Olive (each approved by a Microsoft reviewer; repository no longer public) | 4 |
+| [roboflow/supervision](https://github.com/roboflow/supervision/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 28 |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 10 |
+| [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 10 |
+| [morluto/rea](https://github.com/morluto/rea/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 9 |
+| [ros-navigation/navigation2](https://github.com/ros-navigation/navigation2/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) · [docs.nav2.org](https://github.com/ros-navigation/docs.nav2.org/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 6 |
+| [ros-perception/vision_opencv](https://github.com/ros-perception/vision_opencv/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 5 |
+| [pydata/xarray](https://github.com/pydata/xarray/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 4 |
+| [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 3 |
+| [kornia/kornia](https://github.com/kornia/kornia/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 3 |
+| [skfolio/skfolio](https://github.com/skfolio/skfolio/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 3 |
+| [paperclipai/paperclip](https://github.com/paperclipai/paperclip/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 2 |
+| [microsoft/vscode](https://github.com/microsoft/vscode/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 1 |
+
+<br>
+<img src="./assets/divider.svg" width="100%"/>
+<br>
+
+## Recognition
+
+- **Invited speaker**, SGIT 2026 (Students and Graduates in Tech), University of Bradford, 22 October 2026: "Building Intelligent Systems: AI, Machine Learning and Robotics in the Real World"
+- **Reviewer, Springer Nature**: Scientific Reports and BMC Artificial Intelligence (2026)
+- **Reviewer, ICMLDE 2025**: proceedings in Elsevier's Procedia Computer Science
+- **Reviewer, Nigerian Journal of Technology (NIJOTECH)**: four manuscripts reviewed in 2026
+- **MSc Robotics and Automation (Distinction)**, University of Salford, 2025
+- **Technical writing**: [freeCodeCamp](https://www.freecodecamp.org/news/how-to-build-a-real-time-object-detection-and-tracking-pipeline-with-ros-2-and-yolov11/), HackerNoon, DEV Community (freeCodeCamp's X post of my tutorial reached 26.2K views); four technical reports on [Zenodo](https://doi.org/10.5281/zenodo.19284847) with 585 views and 446 downloads
 
 <br>
 <img src="./assets/divider.svg" width="100%"/>
@@ -75,7 +129,7 @@ Location         →  Manchester, United Kingdom · Available globally
 | Domain | Technologies |
 |---|---|
 | **Robotics & Autonomy** | ROS2 · SLAM · Motion Planning · Sensor Fusion · CARLA · ABB RobotStudio |
-| **Computer Vision** | YOLOv5 / v8 / v11 · ByteTrack · StrongSORT · Video-SWIN · MediaPipe · OpenCV |
+| **Computer Vision** | YOLOv8 / v11 · ByteTrack · StrongSORT · Video-SWIN · MediaPipe · OpenCV |
 | **Deep Learning** | PyTorch · Transformer Architecture · Temporal Models · Custom Training Pipelines |
 | **AI Systems** | Multi-Agent Frameworks · LLM Integration · RAG Systems · Reinforcement Learning |
 | **Languages** | Python · C / C++ · JavaScript / TypeScript · Bash |
