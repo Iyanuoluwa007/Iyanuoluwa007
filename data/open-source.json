@@ -1,0 +1,82 @@
+{
+  "updated": "2026-11-30",
+  "totalMerged": 88,
+  "totalRepos": 14,
+  "repos": [
+    {
+      "repo": "roboflow/supervision",
+      "merged": 28,
+      "url": "https://github.com/roboflow/supervision/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
+      "repo": "MervinPraison/PraisonAI",
+      "merged": 10,
+      "url": "https://github.com/MervinPraison/PraisonAI/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
+      "repo": "thedotmack/claude-mem",
+      "merged": 10,
+      "url": "https://github.com/thedotmack/claude-mem/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
+      "repo": "morluto/rea",
+      "merged": 9,
+      "url": "https://github.com/morluto/rea/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
+      "repo": "ros-navigation/navigation2",
+      "merged": 5,
+      "url": "https://github.com/ros-navigation/navigation2/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
+      "repo": "ros-perception/vision_opencv",
+      "merged": 5,
+      "url": "https://github.com/ros-perception/vision_opencv/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
+      "repo": "Microsoft Olive",
+      "merged": 4,
+      "url": null
+    },
+    {
+      "repo": "pydata/xarray",
+      "merged": 4,
+      "url": "https://github.com/pydata/xarray/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
+      "repo": "kornia/kornia",
+      "merged": 3,
+      "url": "https://github.com/kornia/kornia/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
+      "merged": 3,
+      "url": "https://github.com/openvinotoolkit/openvino/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
+      "repo": "skfolio/skfolio",
+      "merged": 3,
+      "url": "https://github.com/skfolio/skfolio/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
+      "repo": "paperclipai/paperclip",
+      "merged": 2,
+      "url": "https://github.com/paperclipai/paperclip/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
+      "repo": "microsoft/vscode",
+      "merged": 1,
+      "url": "https://github.com/microsoft/vscode/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
+      "repo": "ros-navigation/docs.nav2.org",
+      "merged": 1,
+      "url": "https://github.com/ros-navigation/docs.nav2.org/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    }
+  ],
+  "stars": {
+    "roboflow/supervision": 51753,
+    "thedotmack/claude-mem": 120752,
+    "MervinPraison/PraisonAI": 9802
+  }
+}

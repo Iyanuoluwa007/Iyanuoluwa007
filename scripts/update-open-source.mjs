@@ -7,11 +7,14 @@
 //
 // Local run:  GITHUB_TOKEN=$(gh auth token) node scripts/update-open-source.mjs
 
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const USER = process.env.GH_USER || 'Iyanuoluwa007';
 const TOKEN = process.env.GITHUB_TOKEN || process.env.GH_PAT;
 const README = new URL('../README.md', import.meta.url);
+// Machine-readable copy of the same figures, read by the portfolio website
+// (iyanuoluwaoke.vercel.app) so both always show the same numbers.
+const JSON_OUT = new URL('../data/open-source.json', import.meta.url);
 const START = '<!-- OPEN-SOURCE:START -->';
 const END = '<!-- OPEN-SOURCE:END -->';
 
@@ -104,9 +107,11 @@ async function main() {
   const totalRepos = rows.length;
 
   const bullets = [];
+  const starCounts = {};
   for (const r of RANKINGS) {
     const prs = counts.get(r.repo) ?? 0;
-    bullets.push(r.text.replace('{stars}', fmtStars(await stars(r.repo))).replace('{prs}', String(prs)));
+    starCounts[r.repo] = await stars(r.repo);
+    bullets.push(r.text.replace('{stars}', fmtStars(starCounts[r.repo])).replace('{prs}', String(prs)));
   }
   bullets.push(...STATIC_BULLETS);
 
@@ -125,6 +130,17 @@ async function main() {
     END,
   ].join('\n');
 
+  writeJson({
+    updated: today,
+    totalMerged,
+    totalRepos,
+    repos: [
+      ...[...counts].map(([repo, merged]) => ({ repo, merged, url: prLink(repo) })),
+      ...STATIC_REPOS.map((s) => ({ repo: s.name, merged: s.merged, url: null })),
+    ].sort((a, b) => b.merged - a.merged || a.repo.localeCompare(b.repo)),
+    stars: starCounts,
+  });
+
   const readme = readFileSync(README, 'utf8');
   const a = readme.indexOf(START);
   const b = readme.indexOf(END);
@@ -140,6 +156,18 @@ async function main() {
   const next = readme.slice(0, a) + block + readme.slice(b + END.length);
   writeFileSync(README, next);
   console.log(`Open Source block updated: ${totalMerged} merged PRs in ${totalRepos} repositories.`);
+}
+
+// Write the JSON only when a figure changed (the date alone does not count).
+function writeJson(data) {
+  const strip = ({ updated, ...rest }) => JSON.stringify(rest);
+  if (existsSync(JSON_OUT)) {
+    const old = JSON.parse(readFileSync(JSON_OUT, 'utf8'));
+    if (strip(old) === strip(data)) return;
+  }
+  mkdirSync(new URL('../data/', import.meta.url), { recursive: true });
+  writeFileSync(JSON_OUT, `${JSON.stringify(data, null, 2)}\n`);
+  console.log('data/open-source.json updated.');
 }
 
 main().catch((err) => {
