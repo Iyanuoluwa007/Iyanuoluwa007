@@ -1,6 +1,6 @@
 {
   "updated": "2026-11-30",
-  "totalMerged": 88,
+  "totalMerged": 89,
   "totalRepos": 14,
   "repos": [
     {
@@ -24,14 +24,14 @@
       "url": "https://github.com/morluto/rea/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
+      "repo": "ros-perception/vision_opencv",
+      "merged": 6,
+      "url": "https://github.com/ros-perception/vision_opencv/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
       "repo": "ros-navigation/navigation2",
       "merged": 5,
       "url": "https://github.com/ros-navigation/navigation2/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
-    },
-    {
-      "repo": "ros-perception/vision_opencv",
-      "merged": 5,
-      "url": "https://github.com/ros-perception/vision_opencv/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
       "repo": "Microsoft Olive",
@@ -76,7 +76,7 @@
   ],
   "stars": {
     "roboflow/supervision": 51753,
-    "thedotmack/claude-mem": 120752,
-    "MervinPraison/PraisonAI": 9802
+    "thedotmack/claude-mem": 120787,
+    "MervinPraison/PraisonAI": 9811
   }
 }
