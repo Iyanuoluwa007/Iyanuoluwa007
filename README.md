@@ -73,29 +73,34 @@ Location         →  Manchester, United Kingdom · Available globally
 
 ## Open Source
 
-**88 merged pull requests in third-party repositories** (as of 30 November 2026), including **Microsoft Olive**, **Intel OpenVINO** and **Roboflow supervision**. Credited by name in the release notes of [Roboflow supervision 0.31.3](https://github.com/roboflow/supervision/releases/tag/0.31.3) and [REA agents](https://github.com/morluto/rea/releases/tag/rea-agents-6.7.0).
+<!-- OPEN-SOURCE:START -->
+**88 merged pull requests in 14 third-party repositories**, including **Microsoft Olive**, **Intel OpenVINO** and **Roboflow supervision**. Credited by name in the release notes of [Roboflow supervision 0.31.3](https://github.com/roboflow/supervision/releases/tag/0.31.3) and [REA agents](https://github.com/morluto/rea/releases/tag/rea-agents-6.7.0).
 
-- **Top 20 all-time contributor** to [Roboflow supervision](https://github.com/roboflow/supervision/graphs/contributors) (51K+ stars), with 28 merged PRs
-- **#14 of 69 contributors** to [claude-mem](https://github.com/thedotmack/claude-mem/graphs/contributors) (120K+ stars), August to October 2026
-- **#24 of 66 contributors** to [PraisonAI](https://github.com/MervinPraison/PraisonAI/graphs/contributors) in 2026
-- **Intel OpenVINO** [#38942](https://github.com/openvinotoolkit/openvino/pull/38942) closed [issue #23611](https://github.com/openvinotoolkit/openvino/issues/23611), open since March 2024 after four earlier attempts; shipped in the 2026.5 milestone
+- **Top 20** all-time contributor to [Roboflow supervision](https://github.com/roboflow/supervision/graphs/contributors) (51K+ stars), with 28 merged PRs
+- **#14 of 69** contributors to [claude-mem](https://github.com/thedotmack/claude-mem/graphs/contributors) (120K+ stars), August to October 2026
+- **#24 of 66** contributors to [PraisonAI](https://github.com/MervinPraison/PraisonAI/graphs/contributors) (9K+ stars) in 2026, as of 1 November
+- Intel OpenVINO [#38942](https://github.com/openvinotoolkit/openvino/pull/38942) closed [issue #23611](https://github.com/openvinotoolkit/openvino/issues/23611), open since March 2024 after four earlier attempts; shipped in the 2026.5 milestone
 - Maintainer feedback: "Your reproduction matrix pinned down the real cause" (claude-mem owner, [#5089](https://github.com/thedotmack/claude-mem/pull/5089))
 
 | Project | Merged PRs |
 |---|---|
-| Microsoft Olive (each approved by a Microsoft reviewer; repository no longer public) | 4 |
 | [roboflow/supervision](https://github.com/roboflow/supervision/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 28 |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 10 |
 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 10 |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 10 |
 | [morluto/rea](https://github.com/morluto/rea/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 9 |
-| [ros-navigation/navigation2](https://github.com/ros-navigation/navigation2/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) · [docs.nav2.org](https://github.com/ros-navigation/docs.nav2.org/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 6 |
+| [ros-navigation/navigation2](https://github.com/ros-navigation/navigation2/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 5 |
 | [ros-perception/vision_opencv](https://github.com/ros-perception/vision_opencv/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 5 |
 | [pydata/xarray](https://github.com/pydata/xarray/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 4 |
-| [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 3 |
+| Microsoft Olive (each approved by a Microsoft reviewer; repository no longer public) | 4 |
 | [kornia/kornia](https://github.com/kornia/kornia/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 3 |
+| [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 3 |
 | [skfolio/skfolio](https://github.com/skfolio/skfolio/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 3 |
 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 2 |
 | [microsoft/vscode](https://github.com/microsoft/vscode/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 1 |
+| [ros-navigation/docs.nav2.org](https://github.com/ros-navigation/docs.nav2.org/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 1 |
+
+<sub>Updated automatically every day from the GitHub API. Last update: 2026-11-30.</sub>
+<!-- OPEN-SOURCE:END -->
 
 <br>
 <img src="./assets/divider.svg" width="100%"/>
