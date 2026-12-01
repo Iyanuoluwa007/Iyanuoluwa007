@@ -64,8 +64,8 @@ Location         →  Manchester, United Kingdom · Available globally
 
 | App | Client | My role | Links |
 |---|---|---|---|
-| **NorrenWorld** | Norrenberger Financial Group | Contract. Architected the full-stack layer behind portfolio management, analytics and goal-based investing. 18,642 first-time iOS downloads in 90 days (App Store Connect) and 7K+ Android downloads (Google Play Console). | [Google Play](https://play.google.com/store/apps/details?id=com.norrenberger.nicmlmobile) · [App Store](https://apps.apple.com/ng/app/norrenworld/id6502291999) |
-| **First Edge** | First Asset Management (FirstHoldCo group) | Contract. Built the mobile experience and supporting services for account access, payments, fund subscriptions and portfolio records. Named in [ITPulse](https://itpulse.com.ng/first-edge-is-firstholdcos-bet-that-mutual-funds-can-go-mainstream) as one of the engineers behind it. | [App Store](https://apps.apple.com/us/app/first-edge/id6759828990) |
+| **NorrenWorld** | Norrenberger Financial Group | Contract, Mar 2025 to Feb 2026. Architected the full-stack layer behind portfolio management, analytics and goal-based investing. 18,642 first-time iOS downloads in 90 days (App Store Connect) and 7K+ Android downloads (Google Play Console). | [Google Play](https://play.google.com/store/apps/details?id=com.norrenberger.nicmlmobile) · [App Store](https://apps.apple.com/ng/app/norrenworld/id6502291999) |
+| **First Edge** | First Asset Management (FirstHoldCo group) | Contract, Feb 2025 to Jan 2026. Built the mobile experience and supporting services for account access, payments, fund subscriptions and portfolio records. Named in [ITPulse](https://itpulse.com.ng/first-edge-is-firstholdcos-bet-that-mutual-funds-can-go-mainstream) as one of the engineers behind it. | [App Store](https://apps.apple.com/us/app/first-edge/id6759828990) |
 
 <br>
 <img src="./assets/divider.svg" width="100%"/>
