@@ -109,6 +109,9 @@ Location         →  Manchester, United Kingdom · Available globally
 ## Recognition
 
 - **Invited speaker**, SGIT 2026 (Students and Graduates in Tech), University of Bradford, 22 October 2026: "Building Intelligent Systems: AI, Machine Learning and Robotics in the Real World"
+- **Credited in the Microsoft Visual Studio Code 1.147 release notes** (Nov 2026) for PR [#346122](https://github.com/microsoft/vscode/pull/346122) ([release notes](https://code.visualstudio.com/updates/v1_147))
+- **Creator on the skfolio v1.15.9 software release**, archived on Zenodo, DOI [10.5281/zenodo.24721094](https://doi.org/10.5281/zenodo.24721094)
+- **Featured in [Techeconomy](https://techeconomy.ng/can-wealth-management-scale-without-losing-trust)** (Aug 2025) for NorrenWorld engineering
 - **Reviewer, Springer Nature**: Scientific Reports and BMC Artificial Intelligence (2026)
 - **Reviewer, ICMLDE 2025**: proceedings in Elsevier's Procedia Computer Science
 - **Reviewer, Nigerian Journal of Technology (NIJOTECH)**: four manuscripts reviewed in 2026
