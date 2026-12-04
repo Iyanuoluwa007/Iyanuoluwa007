@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03",
-  "totalMerged": 92,
+  "updated": "2026-12-04",
+  "totalMerged": 94,
   "totalRepos": 15,
   "repos": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "repo": "ros-perception/vision_opencv",
-      "merged": 7,
+      "merged": 8,
       "url": "https://github.com/ros-perception/vision_opencv/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
@@ -35,7 +35,7 @@
     },
     {
       "repo": "Microsoft Olive",
-      "merged": 4,
+      "merged": 5,
       "url": null
     },
     {
@@ -80,8 +80,8 @@
     }
   ],
   "stars": {
-    "roboflow/supervision": 51787,
-    "thedotmack/claude-mem": 121457,
-    "MervinPraison/PraisonAI": 9846
+    "roboflow/supervision": 51793,
+    "thedotmack/claude-mem": 121709,
+    "MervinPraison/PraisonAI": 9854
   }
 }

@@ -24,7 +24,7 @@ const STATIC_REPOS = [
   {
     name: 'Microsoft Olive',
     note: 'each approved by a Microsoft reviewer; repository no longer public',
-    merged: 4,
+    merged: 5,
   },
 ];
 
