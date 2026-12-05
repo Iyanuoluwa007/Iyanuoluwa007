@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04",
-  "totalMerged": 96,
+  "updated": "2026-12-05",
+  "totalMerged": 97,
   "totalRepos": 15,
   "repos": [
     {
@@ -54,14 +54,14 @@
       "url": "https://github.com/openvinotoolkit/openvino/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
+      "repo": "paperclipai/paperclip",
+      "merged": 3,
+      "url": "https://github.com/paperclipai/paperclip/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
       "repo": "skfolio/skfolio",
       "merged": 3,
       "url": "https://github.com/skfolio/skfolio/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
-    },
-    {
-      "repo": "paperclipai/paperclip",
-      "merged": 2,
-      "url": "https://github.com/paperclipai/paperclip/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
       "repo": "Edge0-AI/Edge0",
@@ -80,8 +80,8 @@
     }
   ],
   "stars": {
-    "roboflow/supervision": 51805,
-    "thedotmack/claude-mem": 121722,
-    "MervinPraison/PraisonAI": 9856
+    "roboflow/supervision": 51916,
+    "thedotmack/claude-mem": 121830,
+    "MervinPraison/PraisonAI": 9864
   }
 }
