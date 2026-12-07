@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-06",
-  "totalMerged": 97,
-  "totalRepos": 15,
+  "updated": "2026-12-07",
+  "totalMerged": 100,
+  "totalRepos": 16,
   "repos": [
     {
       "repo": "roboflow/supervision",
@@ -29,6 +29,11 @@
       "url": "https://github.com/morluto/rea/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
+      "repo": "pydata/xarray",
+      "merged": 6,
+      "url": "https://github.com/pydata/xarray/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
       "repo": "ros-navigation/navigation2",
       "merged": 6,
       "url": "https://github.com/ros-navigation/navigation2/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
@@ -37,11 +42,6 @@
       "repo": "Microsoft Olive",
       "merged": 5,
       "url": null
-    },
-    {
-      "repo": "pydata/xarray",
-      "merged": 4,
-      "url": "https://github.com/pydata/xarray/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
       "repo": "kornia/kornia",
@@ -74,14 +74,19 @@
       "url": "https://github.com/microsoft/vscode/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
+      "repo": "onnx/onnx",
+      "merged": 1,
+      "url": "https://github.com/onnx/onnx/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
       "repo": "ros-navigation/docs.nav2.org",
       "merged": 1,
       "url": "https://github.com/ros-navigation/docs.nav2.org/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     }
   ],
   "stars": {
-    "roboflow/supervision": 51951,
-    "thedotmack/claude-mem": 121964,
-    "MervinPraison/PraisonAI": 9868
+    "roboflow/supervision": 51967,
+    "thedotmack/claude-mem": 122132,
+    "MervinPraison/PraisonAI": 9871
   }
 }
