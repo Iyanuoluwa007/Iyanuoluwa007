@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-08",
-  "totalMerged": 100,
-  "totalRepos": 16,
+  "updated": "2026-12-09",
+  "totalMerged": 109,
+  "totalRepos": 17,
   "repos": [
     {
       "repo": "roboflow/supervision",
@@ -27,6 +27,11 @@
       "repo": "morluto/rea",
       "merged": 9,
       "url": "https://github.com/morluto/rea/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
+      "repo": "opensetlabs/openset-llm",
+      "merged": 9,
+      "url": "https://github.com/opensetlabs/openset-llm/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
       "repo": "pydata/xarray",
@@ -85,8 +90,8 @@
     }
   ],
   "stars": {
-    "roboflow/supervision": 51969,
-    "thedotmack/claude-mem": 122239,
-    "MervinPraison/PraisonAI": 9875
+    "roboflow/supervision": 51976,
+    "thedotmack/claude-mem": 122354,
+    "MervinPraison/PraisonAI": 9889
   }
 }
