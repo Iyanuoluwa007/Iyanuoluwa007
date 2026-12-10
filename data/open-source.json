@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09",
-  "totalMerged": 109,
+  "updated": "2026-12-10",
+  "totalMerged": 110,
   "totalRepos": 17,
   "repos": [
     {
@@ -35,7 +35,7 @@
     },
     {
       "repo": "pydata/xarray",
-      "merged": 6,
+      "merged": 7,
       "url": "https://github.com/pydata/xarray/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
@@ -90,8 +90,8 @@
     }
   ],
   "stars": {
-    "roboflow/supervision": 51976,
-    "thedotmack/claude-mem": 122354,
-    "MervinPraison/PraisonAI": 9889
+    "roboflow/supervision": 51994,
+    "thedotmack/claude-mem": 122498,
+    "MervinPraison/PraisonAI": 9907
   }
 }
