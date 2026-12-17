@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16",
-  "totalMerged": 122,
+  "updated": "2026-12-17",
+  "totalMerged": 123,
   "totalRepos": 18,
   "repos": [
     {
@@ -74,6 +74,11 @@
       "url": "https://github.com/paperclipai/paperclip/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
+      "repo": "onnx/onnx",
+      "merged": 2,
+      "url": "https://github.com/onnx/onnx/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
       "repo": "Edge0-AI/Edge0",
       "merged": 1,
       "url": "https://github.com/Edge0-AI/Edge0/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
@@ -84,19 +89,14 @@
       "url": "https://github.com/microsoft/vscode/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
-      "repo": "onnx/onnx",
-      "merged": 1,
-      "url": "https://github.com/onnx/onnx/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
-    },
-    {
       "repo": "ros-navigation/docs.nav2.org",
       "merged": 1,
       "url": "https://github.com/ros-navigation/docs.nav2.org/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     }
   ],
   "stars": {
-    "roboflow/supervision": 52062,
-    "thedotmack/claude-mem": 123118,
-    "MervinPraison/PraisonAI": 10518
+    "roboflow/supervision": 52072,
+    "thedotmack/claude-mem": 123200,
+    "MervinPraison/PraisonAI": 10534
   }
 }
