@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17",
-  "totalMerged": 123,
-  "totalRepos": 18,
+  "updated": "2026-12-18",
+  "totalMerged": 126,
+  "totalRepos": 19,
   "repos": [
     {
       "repo": "roboflow/supervision",
@@ -35,7 +35,7 @@
     },
     {
       "repo": "pydata/xarray",
-      "merged": 8,
+      "merged": 9,
       "url": "https://github.com/pydata/xarray/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
@@ -79,6 +79,11 @@
       "url": "https://github.com/onnx/onnx/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
+      "repo": "opencv/opencv",
+      "merged": 2,
+      "url": "https://github.com/opencv/opencv/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
       "repo": "Edge0-AI/Edge0",
       "merged": 1,
       "url": "https://github.com/Edge0-AI/Edge0/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
@@ -95,8 +100,8 @@
     }
   ],
   "stars": {
-    "roboflow/supervision": 52072,
-    "thedotmack/claude-mem": 123200,
-    "MervinPraison/PraisonAI": 10534
+    "roboflow/supervision": 52108,
+    "thedotmack/claude-mem": 123297,
+    "MervinPraison/PraisonAI": 10547
   }
 }
