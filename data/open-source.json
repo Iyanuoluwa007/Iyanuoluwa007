@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-20",
-  "totalMerged": 126,
-  "totalRepos": 19,
+  "updated": "2026-12-21",
+  "totalMerged": 131,
+  "totalRepos": 20,
   "repos": [
     {
       "repo": "roboflow/supervision",
@@ -64,6 +64,16 @@
       "url": "https://github.com/openvinotoolkit/openvino/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
+      "repo": "opencv/opencv",
+      "merged": 4,
+      "url": "https://github.com/opencv/opencv/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
+      "repo": "complydoc/complydoc",
+      "merged": 3,
+      "url": "https://github.com/complydoc/complydoc/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
       "repo": "kornia/kornia",
       "merged": 3,
       "url": "https://github.com/kornia/kornia/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
@@ -77,11 +87,6 @@
       "repo": "onnx/onnx",
       "merged": 2,
       "url": "https://github.com/onnx/onnx/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
-    },
-    {
-      "repo": "opencv/opencv",
-      "merged": 2,
-      "url": "https://github.com/opencv/opencv/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
       "repo": "Edge0-AI/Edge0",
@@ -100,8 +105,8 @@
     }
   ],
   "stars": {
-    "roboflow/supervision": 52184,
-    "thedotmack/claude-mem": 123532,
-    "MervinPraison/PraisonAI": 10564
+    "roboflow/supervision": 52220,
+    "thedotmack/claude-mem": 123696,
+    "MervinPraison/PraisonAI": 10568
   }
 }
