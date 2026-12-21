@@ -74,7 +74,7 @@ Location         →  Manchester, United Kingdom · Available globally
 ## Open Source
 
 <!-- OPEN-SOURCE:START -->
-**131 merged pull requests in 20 third-party repositories**, including **Microsoft Olive**, **Intel OpenVINO** and **Roboflow supervision**. Credited by name in the release notes of [Roboflow supervision 0.31.3](https://github.com/roboflow/supervision/releases/tag/0.31.3) and [REA agents](https://github.com/morluto/rea/releases/tag/rea-agents-6.7.0).
+**133 merged pull requests in 21 third-party repositories**, including **Microsoft Olive**, **Intel OpenVINO** and **Roboflow supervision**. Credited by name in the release notes of [Roboflow supervision 0.31.3](https://github.com/roboflow/supervision/releases/tag/0.31.3) and [REA agents](https://github.com/morluto/rea/releases/tag/rea-agents-6.7.0).
 
 - **Top 20** all-time contributor to [Roboflow supervision](https://github.com/roboflow/supervision/graphs/contributors) (52K+ stars), with 28 merged PRs
 - **#14 of 69** contributors to [claude-mem](https://github.com/thedotmack/claude-mem/graphs/contributors) (123K+ stars), August to October 2026
@@ -93,13 +93,14 @@ Location         →  Manchester, United Kingdom · Available globally
 | [pydata/xarray](https://github.com/pydata/xarray/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 9 |
 | [skfolio/skfolio](https://github.com/skfolio/skfolio/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 7 |
 | [ros-navigation/navigation2](https://github.com/ros-navigation/navigation2/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 6 |
+| [Microsoft Olive (each approved by a Microsoft reviewer; repository no longer public)](https://github.com/Iyanuoluwa007/Iyanuoluwa007/blob/main/evidence/microsoft-olive.md) | 5 |
 | [microsoft/Olive](https://github.com/microsoft/Olive/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 5 |
 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 5 |
-| Microsoft Olive (each approved by a Microsoft reviewer; repository no longer public) | 5 |
 | [opencv/opencv](https://github.com/opencv/opencv/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 4 |
 | [complydoc/complydoc](https://github.com/complydoc/complydoc/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 3 |
 | [kornia/kornia](https://github.com/kornia/kornia/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 3 |
 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 3 |
+| [Kingswithkings/Rise-platform](https://github.com/Kingswithkings/Rise-platform/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 2 |
 | [onnx/onnx](https://github.com/onnx/onnx/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 2 |
 | [Edge0-AI/Edge0](https://github.com/Edge0-AI/Edge0/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 1 |
 | [microsoft/vscode](https://github.com/microsoft/vscode/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 1 |

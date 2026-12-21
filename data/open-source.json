@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-21",
-  "totalMerged": 131,
-  "totalRepos": 20,
+  "totalMerged": 133,
+  "totalRepos": 21,
   "repos": [
     {
       "repo": "roboflow/supervision",
@@ -51,7 +51,7 @@
     {
       "repo": "Microsoft Olive",
       "merged": 5,
-      "url": null
+      "url": "https://github.com/Iyanuoluwa007/Iyanuoluwa007/blob/main/evidence/microsoft-olive.md"
     },
     {
       "repo": "microsoft/Olive",
@@ -84,6 +84,11 @@
       "url": "https://github.com/paperclipai/paperclip/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
+      "repo": "Kingswithkings/Rise-platform",
+      "merged": 2,
+      "url": "https://github.com/Kingswithkings/Rise-platform/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
       "repo": "onnx/onnx",
       "merged": 2,
       "url": "https://github.com/onnx/onnx/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
@@ -106,7 +111,7 @@
   ],
   "stars": {
     "roboflow/supervision": 52220,
-    "thedotmack/claude-mem": 123696,
-    "MervinPraison/PraisonAI": 10568
+    "thedotmack/claude-mem": 123699,
+    "MervinPraison/PraisonAI": 10569
   }
 }

@@ -25,6 +25,9 @@ const STATIC_REPOS = [
     name: 'Microsoft Olive',
     note: 'each approved by a Microsoft reviewer; repository no longer public',
     merged: 5,
+    // Screenshots of the merged, approved pull requests, saved before the
+    // repository went offline.
+    url: 'https://github.com/Iyanuoluwa007/Iyanuoluwa007/blob/main/evidence/microsoft-olive.md',
   },
 ];
 
@@ -100,7 +103,10 @@ async function main() {
 
   const rows = [
     ...[...counts].map(([repo, merged]) => ({ label: `[${repo}](${prLink(repo)})`, merged })),
-    ...STATIC_REPOS.map((s) => ({ label: `${s.name} (${s.note})`, merged: s.merged })),
+    ...STATIC_REPOS.map((s) => ({
+      label: s.url ? `[${s.name} (${s.note})](${s.url})` : `${s.name} (${s.note})`,
+      merged: s.merged,
+    })),
   ].sort((a, b) => b.merged - a.merged || a.label.localeCompare(b.label));
 
   const totalMerged = rows.reduce((a, r) => a + r.merged, 0);
@@ -136,7 +142,7 @@ async function main() {
     totalRepos,
     repos: [
       ...[...counts].map(([repo, merged]) => ({ repo, merged, url: prLink(repo) })),
-      ...STATIC_REPOS.map((s) => ({ repo: s.name, merged: s.merged, url: null })),
+      ...STATIC_REPOS.map((s) => ({ repo: s.name, merged: s.merged, url: s.url ?? null })),
     ].sort((a, b) => b.merged - a.merged || a.repo.localeCompare(b.repo)),
     stars: starCounts,
   });
