@@ -1,6 +1,6 @@
 # Microsoft Olive: merged pull requests
 
-Microsoft has since withdrawn the [microsoft/Olive](https://github.com/microsoft/Olive) repository from public GitHub, so these pull requests can no longer be opened there. These screenshots were captured while the repository was public.
+Microsoft temporarily withdrew the [microsoft/Olive](https://github.com/microsoft/Olive) repository from public GitHub; it is public again, and the pull requests can be checked live: [my Olive pull requests](https://github.com/microsoft/Olive/pulls?q=is%3Apr+state%3Aclosed+author%3AIyanuoluwa007). The screenshots below are kept as a record from that period.
 
 **5 merged pull requests, each approved by a Microsoft reviewer:**
 

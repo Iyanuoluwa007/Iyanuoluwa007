@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-21",
-  "totalMerged": 133,
-  "totalRepos": 21,
+  "totalMerged": 128,
+  "totalRepos": 20,
   "repos": [
     {
       "repo": "roboflow/supervision",
@@ -49,14 +49,9 @@
       "url": "https://github.com/ros-navigation/navigation2/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
-      "repo": "Microsoft Olive",
-      "merged": 5,
-      "url": "https://github.com/Iyanuoluwa007/Iyanuoluwa007/blob/main/evidence/microsoft-olive.md"
-    },
-    {
       "repo": "microsoft/Olive",
       "merged": 5,
-      "url": "https://github.com/microsoft/Olive/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+      "url": "https://github.com/microsoft/Olive/pulls?q=is%3Apr+state%3Aclosed+author%3AIyanuoluwa007"
     },
     {
       "repo": "openvinotoolkit/openvino",
@@ -111,7 +106,7 @@
   ],
   "stars": {
     "roboflow/supervision": 52220,
-    "thedotmack/claude-mem": 123699,
+    "thedotmack/claude-mem": 123698,
     "MervinPraison/PraisonAI": 10569
   }
 }

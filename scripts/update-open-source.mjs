@@ -18,18 +18,24 @@ const JSON_OUT = new URL('../data/open-source.json', import.meta.url);
 const START = '<!-- OPEN-SOURCE:START -->';
 const END = '<!-- OPEN-SOURCE:END -->';
 
-// Merged work GitHub can no longer show (the repository was taken down).
-// Kept from saved evidence and added to the live totals.
-const STATIC_REPOS = [
-  {
-    name: 'Microsoft Olive',
-    note: 'each approved by a Microsoft reviewer; repository no longer public',
-    merged: 5,
-    // Screenshots of the merged, approved pull requests, saved before the
-    // repository went offline.
-    url: 'https://github.com/Iyanuoluwa007/Iyanuoluwa007/blob/main/evidence/microsoft-olive.md',
+// Merged work GitHub can no longer show (a repository taken down). Kept from
+// saved evidence and added to the live totals. Empty while every repository
+// with merged work is public; never list a repository here that GitHub
+// search still counts, or it is counted twice.
+const STATIC_REPOS = [];
+
+// Custom links for live rows: `url` replaces the default merged-PR search
+// link, and `extra` is appended after the repository name.
+const REPO_LINKS = {
+  'microsoft/Olive': {
+    url: 'https://github.com/microsoft/Olive/pulls?q=is%3Apr+state%3Aclosed+author%3AIyanuoluwa007',
+    // Screenshots saved while the repository was temporarily withdrawn.
+    extra: '([saved screenshots](https://github.com/Iyanuoluwa007/Iyanuoluwa007/blob/main/evidence/microsoft-olive.md))',
   },
-];
+};
+const repoUrl = (repo) => REPO_LINKS[repo]?.url ?? prLink(repo);
+const repoLabel = (repo) =>
+  [`[${repo}](${repoUrl(repo)})`, REPO_LINKS[repo]?.extra].filter(Boolean).join(' ');
 
 // Contributor rankings, fixed as captured in saved evidence (GitHub's ranks
 // move daily, so they are not recalculated). Star counts and merged-PR counts
@@ -102,7 +108,7 @@ async function main() {
   const counts = await mergedPullRequests();
 
   const rows = [
-    ...[...counts].map(([repo, merged]) => ({ label: `[${repo}](${prLink(repo)})`, merged })),
+    ...[...counts].map(([repo, merged]) => ({ label: repoLabel(repo), merged })),
     ...STATIC_REPOS.map((s) => ({
       label: s.url ? `[${s.name} (${s.note})](${s.url})` : `${s.name} (${s.note})`,
       merged: s.merged,
@@ -141,7 +147,7 @@ async function main() {
     totalMerged,
     totalRepos,
     repos: [
-      ...[...counts].map(([repo, merged]) => ({ repo, merged, url: prLink(repo) })),
+      ...[...counts].map(([repo, merged]) => ({ repo, merged, url: repoUrl(repo) })),
       ...STATIC_REPOS.map((s) => ({ repo: s.name, merged: s.merged, url: s.url ?? null })),
     ].sort((a, b) => b.merged - a.merged || a.repo.localeCompare(b.repo)),
     stars: starCounts,
