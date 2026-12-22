@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-21",
-  "totalMerged": 128,
-  "totalRepos": 20,
+  "updated": "2026-12-22",
+  "totalMerged": 127,
+  "totalRepos": 19,
   "repos": [
     {
       "repo": "roboflow/supervision",
@@ -54,14 +54,14 @@
       "url": "https://github.com/microsoft/Olive/pulls?q=is%3Apr+state%3Aclosed+author%3AIyanuoluwa007"
     },
     {
+      "repo": "opencv/opencv",
+      "merged": 5,
+      "url": "https://github.com/opencv/opencv/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
       "repo": "openvinotoolkit/openvino",
       "merged": 5,
       "url": "https://github.com/openvinotoolkit/openvino/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
-    },
-    {
-      "repo": "opencv/opencv",
-      "merged": 4,
-      "url": "https://github.com/opencv/opencv/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
       "repo": "complydoc/complydoc",
@@ -77,11 +77,6 @@
       "repo": "paperclipai/paperclip",
       "merged": 3,
       "url": "https://github.com/paperclipai/paperclip/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
-    },
-    {
-      "repo": "Kingswithkings/Rise-platform",
-      "merged": 2,
-      "url": "https://github.com/Kingswithkings/Rise-platform/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
       "repo": "onnx/onnx",
@@ -105,8 +100,8 @@
     }
   ],
   "stars": {
-    "roboflow/supervision": 52220,
-    "thedotmack/claude-mem": 123698,
-    "MervinPraison/PraisonAI": 10569
+    "roboflow/supervision": 52245,
+    "thedotmack/claude-mem": 123817,
+    "MervinPraison/PraisonAI": 10610
   }
 }
