@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-22",
-  "totalMerged": 127,
-  "totalRepos": 19,
+  "updated": "2026-12-23",
+  "totalMerged": 129,
+  "totalRepos": 20,
   "repos": [
     {
       "repo": "roboflow/supervision",
@@ -79,6 +79,11 @@
       "url": "https://github.com/paperclipai/paperclip/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
+      "repo": "fastmachinelearning/hls4ml",
+      "merged": 2,
+      "url": "https://github.com/fastmachinelearning/hls4ml/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
       "repo": "onnx/onnx",
       "merged": 2,
       "url": "https://github.com/onnx/onnx/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
@@ -100,8 +105,8 @@
     }
   ],
   "stars": {
-    "roboflow/supervision": 52245,
-    "thedotmack/claude-mem": 123817,
-    "MervinPraison/PraisonAI": 10610
+    "roboflow/supervision": 52275,
+    "thedotmack/claude-mem": 123924,
+    "MervinPraison/PraisonAI": 10616
   }
 }
