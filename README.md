@@ -77,7 +77,7 @@ Location         →  Manchester, United Kingdom · Available globally
 **129 merged pull requests in 20 third-party repositories**, including **Microsoft Olive**, **Intel OpenVINO** and **Roboflow supervision**. Credited by name in the release notes of [Roboflow supervision 0.31.3](https://github.com/roboflow/supervision/releases/tag/0.31.3) and [REA agents](https://github.com/morluto/rea/releases/tag/rea-agents-6.7.0).
 
 - **Top 20** all-time contributor to [Roboflow supervision](https://github.com/roboflow/supervision/graphs/contributors) (52K+ stars), with 28 merged PRs
-- **#14 of 69** contributors to [claude-mem](https://github.com/thedotmack/claude-mem/graphs/contributors) (123K+ stars), August to October 2026
+- **#14 of 69** contributors to [claude-mem](https://github.com/thedotmack/claude-mem/graphs/contributors) (124K+ stars), August to October 2026
 - **#24 of 66** contributors to [PraisonAI](https://github.com/MervinPraison/PraisonAI/graphs/contributors) (10K+ stars) in 2026, as of 1 November
 - Intel OpenVINO [#38942](https://github.com/openvinotoolkit/openvino/pull/38942) closed [issue #23611](https://github.com/openvinotoolkit/openvino/issues/23611), open since March 2024 after four earlier attempts; shipped in the 2026.5 milestone
 - Maintainer feedback: "Your reproduction matrix pinned down the real cause" (claude-mem owner, [#5089](https://github.com/thedotmack/claude-mem/pull/5089))
@@ -105,7 +105,7 @@ Location         →  Manchester, United Kingdom · Available globally
 | [microsoft/vscode](https://github.com/microsoft/vscode/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 1 |
 | [ros-navigation/docs.nav2.org](https://github.com/ros-navigation/docs.nav2.org/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 1 |
 
-<sub>Updated automatically every day from the GitHub API. Last update: 2026-12-23.</sub>
+<sub>Updated automatically every day from the GitHub API. Last update: 2026-12-24.</sub>
 <!-- OPEN-SOURCE:END -->
 
 <br>

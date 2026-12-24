@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "totalMerged": 129,
   "totalRepos": 20,
   "repos": [
@@ -105,8 +105,8 @@
     }
   ],
   "stars": {
-    "roboflow/supervision": 52275,
-    "thedotmack/claude-mem": 123924,
-    "MervinPraison/PraisonAI": 10616
+    "roboflow/supervision": 52290,
+    "thedotmack/claude-mem": 124017,
+    "MervinPraison/PraisonAI": 10620
   }
 }
