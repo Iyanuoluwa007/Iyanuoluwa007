@@ -74,7 +74,7 @@ Location         →  Manchester, United Kingdom · Available globally
 ## Open Source
 
 <!-- OPEN-SOURCE:START -->
-**136 merged pull requests in 20 third-party repositories**, including **Microsoft Olive**, **Intel OpenVINO** and **Roboflow supervision**. Credited by name in the release notes of [Roboflow supervision 0.31.3](https://github.com/roboflow/supervision/releases/tag/0.31.3) and [REA agents](https://github.com/morluto/rea/releases/tag/rea-agents-6.7.0).
+**137 merged pull requests in 20 third-party repositories**, including **Microsoft Olive**, **Intel OpenVINO** and **Roboflow supervision**. Credited by name in the release notes of [Roboflow supervision 0.31.3](https://github.com/roboflow/supervision/releases/tag/0.31.3) and [REA agents](https://github.com/morluto/rea/releases/tag/rea-agents-6.7.0).
 
 - **Top 20** all-time contributor to [Roboflow supervision](https://github.com/roboflow/supervision/graphs/contributors) (52K+ stars), with 28 merged PRs
 - **#14 of 69** contributors to [claude-mem](https://github.com/thedotmack/claude-mem/graphs/contributors) (124K+ stars), August to October 2026
@@ -85,7 +85,7 @@ Location         →  Manchester, United Kingdom · Available globally
 | Project | Merged PRs |
 |---|---|
 | [roboflow/supervision](https://github.com/roboflow/supervision/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 28 |
-| [morluto/rea](https://github.com/morluto/rea/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 15 |
+| [morluto/rea](https://github.com/morluto/rea/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 16 |
 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 10 |
 | [ros-perception/vision_opencv](https://github.com/ros-perception/vision_opencv/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 10 |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 10 |
@@ -105,7 +105,7 @@ Location         →  Manchester, United Kingdom · Available globally
 | [microsoft/vscode](https://github.com/microsoft/vscode/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 1 |
 | [ros-navigation/docs.nav2.org](https://github.com/ros-navigation/docs.nav2.org/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 1 |
 
-<sub>Updated automatically every day from the GitHub API. Last update: 2026-12-25.</sub>
+<sub>Updated automatically every day from the GitHub API. Last update: 2026-12-26.</sub>
 <!-- OPEN-SOURCE:END -->
 
 <br>
