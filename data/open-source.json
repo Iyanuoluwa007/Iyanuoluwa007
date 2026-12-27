@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26",
-  "totalMerged": 137,
+  "updated": "2026-12-27",
+  "totalMerged": 141,
   "totalRepos": 20,
   "repos": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "repo": "morluto/rea",
-      "merged": 16,
+      "merged": 18,
       "url": "https://github.com/morluto/rea/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
@@ -64,6 +64,11 @@
       "url": "https://github.com/openvinotoolkit/openvino/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
+      "repo": "fastmachinelearning/hls4ml",
+      "merged": 4,
+      "url": "https://github.com/fastmachinelearning/hls4ml/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
       "repo": "complydoc/complydoc",
       "merged": 3,
       "url": "https://github.com/complydoc/complydoc/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
@@ -77,11 +82,6 @@
       "repo": "paperclipai/paperclip",
       "merged": 3,
       "url": "https://github.com/paperclipai/paperclip/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
-    },
-    {
-      "repo": "fastmachinelearning/hls4ml",
-      "merged": 2,
-      "url": "https://github.com/fastmachinelearning/hls4ml/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
       "repo": "onnx/onnx",
@@ -105,8 +105,8 @@
     }
   ],
   "stars": {
-    "roboflow/supervision": 52318,
-    "thedotmack/claude-mem": 124201,
-    "MervinPraison/PraisonAI": 10624
+    "roboflow/supervision": 52329,
+    "thedotmack/claude-mem": 124295,
+    "MervinPraison/PraisonAI": 10633
   }
 }
