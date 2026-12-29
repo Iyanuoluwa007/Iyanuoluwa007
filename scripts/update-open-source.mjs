@@ -78,9 +78,10 @@ async function gh(path) {
   return { status: res.status, body: res.status === 202 ? null : await res.json() };
 }
 
-// Merged PRs authored by USER in repositories USER does not own.
+// Merged PRs authored by USER in public repositories USER does not own.
+// `is:public` keeps private repositories out whichever token is used.
 async function mergedPullRequests() {
-  const q = encodeURIComponent(`type:pr author:${USER} is:merged -user:${USER}`);
+  const q = encodeURIComponent(`type:pr author:${USER} is:merged is:public -user:${USER}`);
   const counts = new Map();
   let total = 0;
   for (let page = 1; page <= 10; page++) {
