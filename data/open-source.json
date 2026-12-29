@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-29",
-  "totalMerged": 142,
-  "totalRepos": 20,
+  "totalMerged": 143,
+  "totalRepos": 21,
   "repos": [
     {
       "repo": "roboflow/supervision",
@@ -94,6 +94,11 @@
       "url": "https://github.com/Edge0-AI/Edge0/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
+      "repo": "Farama-Foundation/PettingZoo",
+      "merged": 1,
+      "url": "https://github.com/Farama-Foundation/PettingZoo/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
       "repo": "microsoft/vscode",
       "merged": 1,
       "url": "https://github.com/microsoft/vscode/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
@@ -105,8 +110,8 @@
     }
   ],
   "stars": {
-    "roboflow/supervision": 52357,
-    "thedotmack/claude-mem": 124511,
+    "roboflow/supervision": 52362,
+    "thedotmack/claude-mem": 124553,
     "MervinPraison/PraisonAI": 10642
   }
 }
