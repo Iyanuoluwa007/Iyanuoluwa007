@@ -123,7 +123,7 @@ Location         →  Manchester, United Kingdom · Available globally
 - **Reviewer, ICMLDE 2025**: proceedings in Elsevier's Procedia Computer Science
 - **Reviewer, Nigerian Journal of Technology (NIJOTECH)**: four manuscripts reviewed in 2026
 - **MSc Robotics and Automation (Distinction)**, University of Salford, 2025
-- **Technical writing**: [freeCodeCamp](https://www.freecodecamp.org/news/how-to-build-a-real-time-object-detection-and-tracking-pipeline-with-ros-2-and-yolov11/), HackerNoon, DEV Community (freeCodeCamp's X post of my tutorial reached 26.2K views); four technical reports on [Zenodo](https://doi.org/10.5281/zenodo.19284847) with 585 views and 446 downloads
+- **Technical writing**: [freeCodeCamp](https://www.freecodecamp.org/news/how-to-build-a-real-time-object-detection-and-tracking-pipeline-with-ros-2-and-yolov11/), HackerNoon, DEV Community (freeCodeCamp's X post of my tutorial reached 26.2K views); four technical reports on [Zenodo](https://doi.org/10.5281/zenodo.19284847) with 785 views and 654 downloads
 
 <br>
 <img src="./assets/divider.svg" width="100%"/>
