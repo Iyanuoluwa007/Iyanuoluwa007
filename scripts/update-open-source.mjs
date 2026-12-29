@@ -127,7 +127,8 @@ async function main() {
   }
   bullets.push(...STATIC_BULLETS);
 
-  const today = new Date().toISOString().slice(0, 10);
+  // UK date (YYYY-MM-DD), matching the midnight UK schedule.
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(new Date());
   const block = [
     START,
     `**${totalMerged} merged pull requests in ${totalRepos} third-party repositories**, including **Microsoft Olive**, **Intel OpenVINO** and **Roboflow supervision**. Credited by name in the release notes of [Roboflow supervision 0.31.3](https://github.com/roboflow/supervision/releases/tag/0.31.3) and [REA agents](https://github.com/morluto/rea/releases/tag/rea-agents-6.7.0).`,
@@ -158,11 +159,10 @@ async function main() {
   const b = readme.indexOf(END);
   if (a === -1 || b === -1 || b < a) throw new Error('README markers not found');
   const current = readme.slice(a, b + END.length);
-  // Ignore the date line when comparing, so days with no real change do not
-  // produce a commit.
-  const withoutDate = (s) => s.replace(/Last update: \d{4}-\d{2}-\d{2}\./, '');
-  if (withoutDate(current) === withoutDate(block)) {
-    console.log('No change in open-source figures.');
+  // The date counts as a change, so "Last update" always shows the last
+  // successful run even when the figures stay the same.
+  if (current === block) {
+    console.log('Open Source block already up to date.');
     return;
   }
   const next = readme.slice(0, a) + block + readme.slice(b + END.length);
@@ -170,12 +170,11 @@ async function main() {
   console.log(`Open Source block updated: ${totalMerged} merged PRs in ${totalRepos} repositories.`);
 }
 
-// Write the JSON only when a figure changed (the date alone does not count).
+// Write the JSON when a figure or the date changed.
 function writeJson(data) {
-  const strip = ({ updated, ...rest }) => JSON.stringify(rest);
   if (existsSync(JSON_OUT)) {
     const old = JSON.parse(readFileSync(JSON_OUT, 'utf8'));
-    if (strip(old) === strip(data)) return;
+    if (JSON.stringify(old) === JSON.stringify(data)) return;
   }
   mkdirSync(new URL('../data/', import.meta.url), { recursive: true });
   writeFileSync(JSON_OUT, `${JSON.stringify(data, null, 2)}\n`);

@@ -2,7 +2,8 @@ name: Update open-source stats
 
 on:
   schedule:
-    - cron: '30 6 * * *'   # daily at 06:30 UTC, after the contributions graph job
+    - cron: '0 0 * * *'    # daily at 12am UK time (GitHub may start it late)
+      timezone: 'Europe/London'
   workflow_dispatch:       # manual trigger
 
 permissions:
@@ -17,6 +18,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main          # latest commit, so re-running an old run cannot conflict
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
