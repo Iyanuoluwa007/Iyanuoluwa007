@@ -5,6 +5,9 @@
 // If any GitHub call fails the script exits without touching README.md, so a
 // bad run never replaces good numbers with partial ones.
 //
+// Also refreshes the Zenodo view and download totals in the Recognition
+// section. If Zenodo cannot be read, those keep their last values.
+//
 // Local run:  GITHUB_TOKEN=$(gh auth token) node scripts/update-open-source.mjs
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -105,6 +108,38 @@ const fmtStars = (n) => (n >= 1000 ? `${Math.floor(n / 1000)}K+` : String(n));
 const prLink = (repo) =>
   `https://github.com/${repo}/pulls?q=is%3Apr+author%3A${USER}+is%3Amerged`;
 
+// Technical reports on Zenodo; the README shows their combined totals.
+const ZENODO_RECORDS = ['19284847', '18751702', '18751803', '18751778'];
+const ZENODO_TEXT = /[\d,]+ views and [\d,]+ downloads/;
+
+// Returns `readme` with current Zenodo totals, or unchanged if any report
+// cannot be read.
+async function withZenodoTotals(readme) {
+  try {
+    if (!ZENODO_TEXT.test(readme)) throw new Error('totals not found in README');
+    let views = 0;
+    let downloads = 0;
+    for (const id of ZENODO_RECORDS) {
+      const res = await fetch(`https://zenodo.org/api/records/${id}`, {
+        headers: { 'User-Agent': 'profile-readme-updater' },
+        signal: AbortSignal.timeout(20000),
+      });
+      if (!res.ok) throw new Error(`record ${id}: ${res.status}`);
+      const { stats } = await res.json();
+      if (!Number.isInteger(stats?.views) || !Number.isInteger(stats?.downloads)) {
+        throw new Error(`record ${id}: no totals`);
+      }
+      views += stats.views;
+      downloads += stats.downloads;
+    }
+    console.log(`Zenodo: ${views} views, ${downloads} downloads.`);
+    return readme.replace(ZENODO_TEXT, `${views} views and ${downloads} downloads`);
+  } catch (err) {
+    console.warn(`Zenodo totals left as they were (${err.message}).`);
+    return readme;
+  }
+}
+
 async function main() {
   const counts = await mergedPullRequests();
 
@@ -159,14 +194,13 @@ async function main() {
   const a = readme.indexOf(START);
   const b = readme.indexOf(END);
   if (a === -1 || b === -1 || b < a) throw new Error('README markers not found');
-  const current = readme.slice(a, b + END.length);
   // The date counts as a change, so "Last update" always shows the last
   // successful run even when the figures stay the same.
-  if (current === block) {
-    console.log('Open Source block already up to date.');
+  const next = await withZenodoTotals(readme.slice(0, a) + block + readme.slice(b + END.length));
+  if (next === readme) {
+    console.log('README already up to date.');
     return;
   }
-  const next = readme.slice(0, a) + block + readme.slice(b + END.length);
   writeFileSync(README, next);
   console.log(`Open Source block updated: ${totalMerged} merged PRs in ${totalRepos} repositories.`);
 }
