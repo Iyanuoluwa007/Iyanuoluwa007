@@ -79,7 +79,7 @@ Location         →  Manchester, United Kingdom · Available globally
 - **Top 20** all-time contributor to [Roboflow supervision](https://github.com/roboflow/supervision/graphs/contributors) (52K+ stars), with 28 merged PRs
 - **#14 of 69** contributors to [claude-mem](https://github.com/thedotmack/claude-mem/graphs/contributors) (124K+ stars), August to October 2026
 - **#24 of 66** contributors to [PraisonAI](https://github.com/MervinPraison/PraisonAI/graphs/contributors) (10K+ stars) in 2026, as of 1 November
-- Intel OpenVINO [#38942](https://github.com/openvinotoolkit/openvino/pull/38942) closed [issue #23611](https://github.com/openvinotoolkit/openvino/issues/23611), open since March 2024 after four earlier attempts; shipped in the 2026.5 milestone
+- Intel OpenVINO [#38942](https://github.com/openvinotoolkit/openvino/pull/38942) closed [issue #23611](https://github.com/openvinotoolkit/openvino/issues/23611), open since March 2024 after three earlier pull requests by others; shipped in the 2026.5 milestone
 - Maintainer feedback: "Your reproduction matrix pinned down the real cause" (claude-mem owner, [#5089](https://github.com/thedotmack/claude-mem/pull/5089))
 
 | Project | Merged PRs |
