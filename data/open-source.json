@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-30",
-  "totalMerged": 144,
+  "totalMerged": 149,
   "totalRepos": 22,
   "repos": [
     {
@@ -42,6 +42,11 @@
       "repo": "skfolio/skfolio",
       "merged": 8,
       "url": "https://github.com/skfolio/skfolio/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
+    },
+    {
+      "repo": "isaac-sim/IsaacLab",
+      "merged": 6,
+      "url": "https://github.com/isaac-sim/IsaacLab/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
       "repo": "ros-navigation/navigation2",
@@ -99,11 +104,6 @@
       "url": "https://github.com/Farama-Foundation/PettingZoo/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
     },
     {
-      "repo": "isaac-sim/IsaacLab",
-      "merged": 1,
-      "url": "https://github.com/isaac-sim/IsaacLab/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
-    },
-    {
       "repo": "microsoft/vscode",
       "merged": 1,
       "url": "https://github.com/microsoft/vscode/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged"
@@ -115,8 +115,8 @@
     }
   ],
   "stars": {
-    "roboflow/supervision": 52363,
-    "thedotmack/claude-mem": 124584,
-    "MervinPraison/PraisonAI": 10645
+    "roboflow/supervision": 52368,
+    "thedotmack/claude-mem": 124608,
+    "MervinPraison/PraisonAI": 10649
   }
 }
