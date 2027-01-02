@@ -74,7 +74,7 @@ Location         →  Manchester, United Kingdom · Available globally
 ## Open Source
 
 <!-- OPEN-SOURCE:START -->
-**159 merged pull requests in 23 third-party repositories**, including **Microsoft Olive**, **Intel OpenVINO** and **Roboflow supervision**. Credited by name in the release notes of [Roboflow supervision 0.31.3](https://github.com/roboflow/supervision/releases/tag/0.31.3) and [REA agents](https://github.com/morluto/rea/releases/tag/rea-agents-6.7.0).
+**162 merged pull requests in 23 third-party repositories**, including **Microsoft Olive**, **Intel OpenVINO** and **Roboflow supervision**. Credited by name in the release notes of [Roboflow supervision 0.31.3](https://github.com/roboflow/supervision/releases/tag/0.31.3) and [REA agents](https://github.com/morluto/rea/releases/tag/rea-agents-6.7.0).
 
 - **Top 20** all-time contributor to [Roboflow supervision](https://github.com/roboflow/supervision/graphs/contributors) (52K+ stars), with 28 merged PRs
 - **#14 of 69** contributors to [claude-mem](https://github.com/thedotmack/claude-mem/graphs/contributors) (124K+ stars), August to October 2026
@@ -86,6 +86,7 @@ Location         →  Manchester, United Kingdom · Available globally
 |---|---|
 | [roboflow/supervision](https://github.com/roboflow/supervision/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 28 |
 | [morluto/rea](https://github.com/morluto/rea/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 18 |
+| [google-deepmind/gbench](https://github.com/google-deepmind/gbench/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 10 |
 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 10 |
 | [ros-perception/vision_opencv](https://github.com/ros-perception/vision_opencv/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 10 |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 10 |
@@ -93,7 +94,6 @@ Location         →  Manchester, United Kingdom · Available globally
 | [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 9 |
 | [pydata/xarray](https://github.com/pydata/xarray/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 9 |
 | [skfolio/skfolio](https://github.com/skfolio/skfolio/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 8 |
-| [google-deepmind/gbench](https://github.com/google-deepmind/gbench/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 7 |
 | [ros-navigation/navigation2](https://github.com/ros-navigation/navigation2/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 6 |
 | [fastmachinelearning/hls4ml](https://github.com/fastmachinelearning/hls4ml/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 5 |
 | [microsoft/Olive](https://github.com/microsoft/Olive/pulls?q=is%3Apr+state%3Aclosed+author%3AIyanuoluwa007) ([saved screenshots](https://github.com/Iyanuoluwa007/Iyanuoluwa007/blob/main/evidence/microsoft-olive.md)) | 5 |
@@ -108,7 +108,7 @@ Location         →  Manchester, United Kingdom · Available globally
 | [microsoft/vscode](https://github.com/microsoft/vscode/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 1 |
 | [ros-navigation/docs.nav2.org](https://github.com/ros-navigation/docs.nav2.org/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged) | 1 |
 
-<sub>Updated automatically every day from the GitHub API. Last update: 2027-01-01.</sub>
+<sub>Updated automatically every day from the GitHub API. Last update: 2027-01-02.</sub>
 <!-- OPEN-SOURCE:END -->
 
 <br>
@@ -125,7 +125,7 @@ Location         →  Manchester, United Kingdom · Available globally
 - **Reviewer, ICMLDE 2025**: proceedings in Elsevier's Procedia Computer Science
 - **Reviewer, Nigerian Journal of Technology (NIJOTECH)**: four manuscripts reviewed in 2026
 - **MSc Robotics and Automation (Distinction)**, University of Salford, 2025
-- **Technical writing**: [freeCodeCamp](https://www.freecodecamp.org/news/how-to-build-a-real-time-object-detection-and-tracking-pipeline-with-ros-2-and-yolov11/), HackerNoon, DEV Community (freeCodeCamp's X post of my tutorial reached 26.2K views); four technical reports on [Zenodo](https://doi.org/10.5281/zenodo.19284847) with 797 views and 670 downloads
+- **Technical writing**: [freeCodeCamp](https://www.freecodecamp.org/news/how-to-build-a-real-time-object-detection-and-tracking-pipeline-with-ros-2-and-yolov11/), HackerNoon, DEV Community (freeCodeCamp's X post of my tutorial reached 26.2K views); four technical reports on [Zenodo](https://doi.org/10.5281/zenodo.19284847) with 797 views and 680 downloads
 
 <br>
 <img src="./assets/divider.svg" width="100%"/>
